@@ -1,0 +1,4 @@
+MSRTC is a third-party brand. This independent design demo uses its emblem to identify the subject of the supplied design.
+Emblem source: https://en.wikipedia.org/wiki/File:Maharashtra_State_Road_Transport_Corporation_logo.png
+The emblem and name remain the property of their respective owners. They are not covered by the code or dependency licenses. Obtain permission before distributing branded builds.
+The bus, landscape and welcome artwork were generated for this prototype.

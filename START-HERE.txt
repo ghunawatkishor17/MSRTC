@@ -1,0 +1,17 @@
+MSRTC v1.2 | Android travel demo
+
+Extract the entire ZIP before opening the project.
+
+Android Studio
+Open the MSRTC folder containing settings.gradle.kts. See MSRTC/README.md for SDK and build instructions.
+
+VS Code
+Open MSRTC/MSRTC.code-workspace.
+
+Android phone
+Open MSRTC-1.2.apk to install the demo or update the earlier demo build.
+
+Offline browser preview
+Open MSRTC-preview.html in a modern browser.
+
+Use fictional details. Login, OTP, payments, tickets and tracking are simulated.

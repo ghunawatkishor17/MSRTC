@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "MSRTC • Live preview",
+      "type": "process",
+      "command": "node",
+      "args": ["tools/preview.mjs"],
+      "isBackground": true,
+      "runOptions": { "instanceLimit": 1 },
+      "problemMatcher": []
+    },
+    {
+      "label": "MSRTC • Build debug APK",
+      "type": "shell",
+      "command": "./gradlew",
+      "windows": { "command": ".\\gradlew.bat" },
+      "args": [":app:assembleDebug"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "MSRTC • Check booking logic",
+      "type": "process",
+      "command": "node",
+      "args": ["--test", "test/model.test.cjs"],
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
